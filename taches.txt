@@ -5,3 +5,4 @@
 1- Conception et implémentation de nouvelles fonctionnalités selon les spécifications définies.
 2- Correction de bugs et optimisation du code pour améliorer les performances.
 >>>>>>> journalc1
+5- Intégration et déploiement de l'application dans l'environnement de test ou de production.
